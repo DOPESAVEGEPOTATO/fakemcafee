@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Fake McAfee Popup Demo</title>
+  <style>
+    body { background:#f2f2f2; font-family:Arial, sans-serif; }
+    .popup {
+      width:400px; padding:20px; margin:100px auto;
+      border:2px solid red; background:#fff; text-align:center;
+      box-shadow:0px 0px 10px rgba(0,0,0,0.3);
+    }
+    .popup h2 { color:red; }
+    .popup button {
+      background:red; color:white; padding:10px 20px;
+      border:none; cursor:pointer; font-weight:bold;
+    }
+  </style>
+</head>
+<body>
+  <div class="popup">
+    <h2>⚠️ Your PC is infected with 5 Viruses!</h2>
+    <p>McAfee has detected SEVERE threats on your system.</p>
+    <button>REMOVE VIRUS NOW</button>
+  </div>
+</body>
+</html>
